@@ -48,7 +48,7 @@
 | [05-Design-System/](05-Design-System/) | UI、视觉风格、交互、音效与美术规范 |
 | [06-Research/](06-Research/) | 研究课题、实验记录、复盘与方法论 |
 
-《放学以后》第二章已更新至 [v0.9.1 源码](https://github.com/yaya5202023-glitch/unity-/tree/main/Assets/Chapter/Exam)。[实机画面](https://github.com/yaya5202023-glitch/unity-/tree/main/Screenshots/v0.9.0)来自 v0.9.0，打开完整工程需要[用已有工程包还原资源](https://github.com/yaya5202023-glitch/unity-/tree/main/Tools)。
+《放学以后》已更新至 [v0.9.2 源码](https://github.com/yaya5202023-glitch/unity-/tree/main/Assets/Chapter)。新版本补充第一章文具、手记和局部雾效，附[模型试渲](https://github.com/yaya5202023-glitch/unity-/blob/main/Screenshots/v0.9.2/first-period.jpg)。[实机画面](https://github.com/yaya5202023-glitch/unity-/tree/main/Screenshots/v0.9.0)来自 v0.9.0，打开完整工程需要[用已有工程包还原资源](https://github.com/yaya5202023-glitch/unity-/tree/main/Tools)。
 
 ![Status](https://img.shields.io/badge/status-Active-b39ddb?style=flat-square)
 ![Type](https://img.shields.io/badge/type-Creative%20Assets-f8bbd0?style=flat-square)

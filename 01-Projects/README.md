@@ -9,7 +9,7 @@
 ### 《放学以后》（高校）
 - 类型：Unity 第一人称箱庭探索 / 心理悬疑
 - 核心方向：写实校园环境、后室式考场空间、理智值与执念叙事。
-- 第二章 v0.9.1 已补入手记门牌、教室灯光缓存和雨声换边过渡，等待 Unity 复测。
+- v0.9.2 补入第一章桌面模型与贴图，调整两章局部雾效和拿取过渡。[模型试渲](https://github.com/yaya5202023-glitch/unity-/blob/main/Screenshots/v0.9.2/first-period.jpg)已完成，等待 Unity 复测。
 - 资产入口：[章节与系统设计](高校/) · [Unity 源码与实机记录](https://github.com/yaya5202023-glitch/unity-)。
 
 ### 《天使折翼》
