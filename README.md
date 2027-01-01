@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="AI 创作资产库" width="100%"/>
+<img src="assets/banner-anime.svg" alt="AI 创作资产库" width="100%"/>
 
-![Status](https://img.shields.io/badge/status-Active-brightgreen?style=flat-square)
-![Type](https://img.shields.io/badge/type-Creative%20Assets-5a6fa8?style=flat-square)
-![Docs](https://img.shields.io/badge/docs-Markdown-243447?style=flat-square)
+![Status](https://img.shields.io/badge/status-Active-b39ddb?style=flat-square)
+![Type](https://img.shields.io/badge/type-Creative%20Assets-f8bbd0?style=flat-square)
+![Docs](https://img.shields.io/badge/docs-Markdown-ce93d8?style=flat-square)
 
 </div>
 
-# AI 创作资产库
+# ✨ AI 创作资产库 📚
 
 > GPT 与创作者协作积累的项目、世界观、角色设定、AI 工作流、设计规范与研究文档。
 
