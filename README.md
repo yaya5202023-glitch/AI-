@@ -8,12 +8,23 @@
 
 | 目录 | 内容 |
 |---|---|
-| `01-Projects/` | 游戏、动画、工具与其他具体项目 |
-| `02-Worldbuilding/` | 神庭体系、世界观、时间线、地图与设定 |
-| `03-Characters/` | 原创角色档案、立绘规范、三视图与角色关系 |
-| `04-AI-Workflow/` | ComfyUI、Unity MCP、提示词库与 Agent 工作流 |
-| `05-Design-System/` | UI、视觉风格、交互、音效与美术规范 |
-| `06-Research/` | 研究课题、实验记录、复盘与方法论 |
+| [01-Projects/](01-Projects/) | 游戏、动画、工具与其他具体项目 |
+| [02-Worldbuilding/](02-Worldbuilding/) | 神庭体系、世界观、时间线、地图与设定 |
+| [03-Characters/](03-Characters/) | 原创角色档案、立绘规范、三视图与角色关系 |
+| [04-AI-Workflow/](04-AI-Workflow/) | ComfyUI、Unity MCP、提示词库与 Agent 工作流 |
+| [05-Design-System/](05-Design-System/) | UI、视觉风格、交互、音效与美术规范 |
+| [06-Research/](06-Research/) | 研究课题、实验记录、复盘与方法论 |
+
+## 已归档的重点资料
+
+### 《放学以后》/《高校》
+- [剧情总纲：双周目与真结局](01-Projects/高校/剧情总纲_双周目与真结局.md)
+- [第二章系统设计与状态规则](01-Projects/高校/第二章系统设计与状态规则.md)
+- [第二章美术验收清单](01-Projects/高校/第二章美术验收清单_归档版.md)
+
+### 神庭 OC 体系
+- [世界观总纲与历史时间线](02-Worldbuilding/神庭/世界观总纲与历史时间线.md)
+- 角色档案：[星](03-Characters/星.md) · [玛利亚](03-Characters/玛利亚.md) · [思语](03-Characters/思语.md) · [心](03-Characters/心.md) · [白龙](03-Characters/白龙.md) · [枫](03-Characters/枫.md)
 
 ## 当前重点项目
 
