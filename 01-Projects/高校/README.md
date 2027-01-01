@@ -1,6 +1,6 @@
 # 《放学以后》/《高校》
 
-[创作档案](../../README.md)　/　[项目](../README.md)　/　[Unity 开发文档 ↗](https://github.com/yaya5202023-glitch/unity-)
+[创作档案](../../README.md)　/　[项目](../README.md)　/　[Unity 源码与文档 ↗](https://github.com/yaya5202023-glitch/unity-)
 
 [系统规则](第二章系统设计与状态规则.md) · [美术验收](第二章美术验收清单_归档版.md) · [剧情总纲（剧透）](剧情总纲_双周目与真结局.md)
 
@@ -9,6 +9,12 @@
 - **类型**：Unity 第一人称箱庭探索 / 心理悬疑
 - **核心体验**：从熟悉的校园空间逐步进入异常空间，通过探索、文本、战斗与执念解放拼合故事。
 - **美术方向**：现实校园超写实；冷色、低照度；局部灯光塑造空间；避免过度滤镜和网页感 UI。
+
+## 第二章近况
+
+**v0.9.1 源码 · 2027-01-02**　见过同学后，手记会保留见面地点。窗户在走廊两侧换边时，雨声和枪身侧光也随之过渡。当前可玩流程衔接到第三章开场。
+
+[第二章源码](https://github.com/yaya5202023-glitch/unity-/tree/main/Assets/Chapter/Exam) · [用工程包还原](https://github.com/yaya5202023-glitch/unity-/tree/main/Tools) · [v0.9.0 实机图](https://github.com/yaya5202023-glitch/unity-/tree/main/Screenshots/v0.9.0) · [云端检查与实机记录](https://github.com/yaya5202023-glitch/unity-/tree/main/Docs/Testing)
 
 ## 章节结构
 
