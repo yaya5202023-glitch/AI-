@@ -1,29 +1,43 @@
-<div align="center">
+<p align="center">
+  <img src="assets/archive.webp" alt="创作档案 · AI 创作资产库，星与云上的神庭" width="100%">
+</p>
 
-<img src="assets/banner-anime.svg" alt="AI 创作资产库" width="100%"/>
+<p align="center">
+  <a href="01-Projects/">项目</a> · <a href="02-Worldbuilding/">世界观</a> · <a href="03-Characters/">角色</a> · <a href="04-AI-Workflow/">工作流</a> · <a href="05-Design-System/">设计</a> · <a href="06-Research/">研究</a>
+</p>
 
-![Status](https://img.shields.io/badge/status-Active-b39ddb?style=flat-square)
-![Type](https://img.shields.io/badge/type-Creative%20Assets-f8bbd0?style=flat-square)
-![Docs](https://img.shields.io/badge/docs-Markdown-ce93d8?style=flat-square)
+<p align="center">
+  <a href="02-Worldbuilding/神庭/世界观总纲与历史时间线.md" title="阅读神庭历史与世界设定"><img src="assets/divine-court.webp" alt="星与诸神" width="32%"></a>
+  <a href="01-Projects/高校/" title="查看《高校》项目设定"><img src="assets/classroom.webp" alt="放学以后" width="32%"></a>
+  <a href="01-Projects/天使折翼/" title="阅读 1785—1786 年战役时间线"><img src="assets/angels.webp" alt="天使折翼" width="32%"></a>
+</p>
 
-</div>
+这里收录了我和 GPT 一起整理的游戏设计、动画企划、原创角色与制作笔记。
 
-# ✨ AI 创作资产库 📚
+## 神庭人物
 
-> GPT 与创作者协作积累的项目、世界观、角色设定、AI 工作流、设计规范与研究文档。
+「既然花卉如此好看，为何还要任其凋零呢？」
 
-本仓库用于长期保存可复用的创作资产。重点不是堆积文件，而是让每一份资产都有明确归属、用途、版本和维护路径。
+星先问了花神，后来又问了玛利亚。[她们的回答一模一样。](02-Worldbuilding/神庭/世界观总纲与历史时间线.md#6-关键故事种子)
 
-## 📑 目录
+<p align="center">
+  <a href="03-Characters/星.md" title="星 · 诸神之母"><img src="assets/emblems/xing.webp" alt="星" width="86" height="86"></a>&#8288;&nbsp;&#8288;<a href="03-Characters/玛利亚.md" title="玛利亚 · 花神之女"><img src="assets/emblems/maria.webp" alt="玛利亚" width="86" height="86"></a>&#8288;&nbsp;&#8288;<a href="03-Characters/思语.md" title="思语 · 神裁"><img src="assets/emblems/siyu.webp" alt="思语" width="86" height="86"></a>
+  <a href="03-Characters/心.md" title="心 · 灾厄"><img src="assets/emblems/xin.webp" alt="心" width="86" height="86"></a>&#8288;&nbsp;&#8288;<a href="03-Characters/白龙.md" title="白龙 · 时间"><img src="assets/emblems/dragon.webp" alt="白龙" width="86" height="86"></a>&#8288;&nbsp;&#8288;<a href="03-Characters/枫.md" title="枫 · 七罪"><img src="assets/emblems/feng.webp" alt="枫" width="86" height="86"></a>
+</p>
 
-- [目录结构](#-目录结构)
-- [已归档的重点资料](#-已归档的重点资料)
-- [独立工程仓库](#-独立工程仓库)
-- [当前重点项目](#-当前重点项目)
-- [维护约定](#-维护约定)
-- [资产状态](#-资产状态)
+## 项目手记
 
-## 🗂️ 目录结构
+**[星与诸神](02-Worldbuilding/神庭/世界观总纲与历史时间线.md)**　星收养了花神的遗孤。玛利亚六岁那年，旧神庭将她押上刑场。  
+[神庭时间线](02-Worldbuilding/神庭/世界观总纲与历史时间线.md#2-历史脉络) · [权柄与契约](02-Worldbuilding/神庭/世界观总纲与历史时间线.md#3-权柄与契约规则) · [角色图鉴](03-Characters/)
+
+**[放学以后](01-Projects/高校/)**　推开天台的门，外面却是另一条走廊。  
+[系统](01-Projects/高校/第二章系统设计与状态规则.md) · [美术](01-Projects/高校/第二章美术验收清单_归档版.md) · [剧情（剧透）](01-Projects/高校/剧情总纲_双周目与真结局.md) · [Unity ↗](https://github.com/yaya5202023-glitch/unity-)
+
+**[天使折翼](01-Projects/天使折翼/)**　1786 年，外援必经的平原成了正面战场。沙盘上每一次推进，都会落到一个人的日常里。  
+[战役时间线](01-Projects/天使折翼/README.md#已确认时间线) · [战略地理](01-Projects/天使折翼/README.md#战略地理与叙事重点)
+
+<details>
+<summary><b>资产目录与维护约定</b></summary>
 
 | 目录 | 内容 |
 |---|---|
@@ -34,44 +48,28 @@
 | [05-Design-System/](05-Design-System/) | UI、视觉风格、交互、音效与美术规范 |
 | [06-Research/](06-Research/) | 研究课题、实验记录、复盘与方法论 |
 
-## 📌 已归档的重点资料
+《高校》的独立仓库先收录项目文档，Unity 原始工程仍待同步。
 
-### 《放学以后》/《高校》
-- [剧情总纲：双周目与真结局](01-Projects/高校/剧情总纲_双周目与真结局.md)
-- [第二章系统设计与状态规则](01-Projects/高校/第二章系统设计与状态规则.md)
-- [第二章美术验收清单](01-Projects/高校/第二章美术验收清单_归档版.md)
+![Status](https://img.shields.io/badge/status-Active-b39ddb?style=flat-square)
+![Type](https://img.shields.io/badge/type-Creative%20Assets-f8bbd0?style=flat-square)
+![Docs](https://img.shields.io/badge/docs-Markdown-ce93d8?style=flat-square)
 
-### 神庭 OC 体系
-- [世界观总纲与历史时间线](02-Worldbuilding/神庭/世界观总纲与历史时间线.md)
-- 角色档案：[星](03-Characters/星.md) · [玛利亚](03-Characters/玛利亚.md) · [思语](03-Characters/思语.md) · [心](03-Characters/心.md) · [白龙](03-Characters/白龙.md) · [枫](03-Characters/枫.md)
+### 维护约定
 
-## 🔗 独立工程仓库
+- 优先保存能追踪修改的 Markdown、脚本、SVG、配置和源文件。
+- 大型视频、模型、音频和贴图优先使用 Git LFS 或外部存储。
+- 项目 README 记录目标、状态、依赖、运行方式和待办。提交说明写清修改目的，调整结构时同步修订文档。
+- 记录第三方素材的作者、来源、许可证和允许用途。
+- 不提交密钥、令牌、密码及个人隐私数据。
 
-- **《高校》Unity 工程仓库**：[yaya5202023-glitch/unity-](https://github.com/yaya5202023-glitch/unity-) — 存放 Unity 工程、专用文档、版本记录与测试证据。当前先完成仓库骨架，原始 Unity 工程待从开发电脑同步。
+**Draft** 为探索中的草稿，**Active** 为正在使用或迭代，**Stable** 为稳定可复用，**Archived** 仅供历史查阅。
 
-## 🚧 当前重点项目
+</details>
 
-- **《放学以后》/《高校》**：Unity 箱庭探索游戏，维护章节设计、系统架构、美术规范与测试记录。
-- **《天使折翼》**：历史架空战争沙盘动画，维护时间线、战略地理、叙事结构与演出方案。
-- **神庭 OC 体系**：维护世界观、角色档案、事件时间线、地图和视觉规范。
-- **AI 创作工作流**：沉淀 ComfyUI、Unity MCP、提示词与跨工具协作经验。
+<p align="center">
+  <a href="https://github.com/yaya5202023-glitch/unity-" title="前往《放学以后》"><img src="assets/flight.svg" alt="纸飞机从校园飞向神庭 · 前往《放学以后》" width="100%"></a>
+</p>
 
-## 📐 维护约定
-
-1. 优先提交 Markdown、脚本、SVG、配置和可追踪的源文件。
-2. 视频、模型、贴图、音频等大型文件优先使用 Git LFS 或外部存储。
-3. 每个项目应有独立 README，记录目标、状态、依赖、运行方式和待办。
-4. 重要改动使用清晰的 Commit message；结构性变更同步更新文档。
-5. 记录第三方素材的作者、来源、许可证和允许用途。
-6. 禁止提交 API Key、访问令牌、密码及个人隐私数据。
-
-## 🏷️ 资产状态
-
-- **Draft**：草稿，仍在探索。
-- **Active**：正在使用或持续迭代。
-- **Stable**：结构稳定，可复用。
-- **Archived**：停止维护，仅作历史参考。
-
----
-
-*本仓库持续演进。每次提交都应让资产更清晰、更容易复用。*
+<p align="center">
+  <a href="https://github.com/yaya5202023-glitch">Xing Luo</a>　·　<a href="https://github.com/yaya5202023-glitch/unity-">《放学以后》开发文档 ↗</a>
+</p>
