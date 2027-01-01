@@ -26,6 +26,10 @@
 - [世界观总纲与历史时间线](02-Worldbuilding/神庭/世界观总纲与历史时间线.md)
 - 角色档案：[星](03-Characters/星.md) · [玛利亚](03-Characters/玛利亚.md) · [思语](03-Characters/思语.md) · [心](03-Characters/心.md) · [白龙](03-Characters/白龙.md) · [枫](03-Characters/枫.md)
 
+## 独立工程仓库
+
+- **《高校》Unity 工程仓库**：[yaya5202023-glitch/unity-](https://github.com/yaya5202023-glitch/unity-) — 存放 Unity 工程、专用文档、版本记录与测试证据。当前先完成仓库骨架，原始 Unity 工程待从开发电脑同步。
+
 ## 当前重点项目
 
 - **《放学以后》/《高校》**：Unity 箱庭探索游戏，维护章节设计、系统架构、美术规范与测试记录。
